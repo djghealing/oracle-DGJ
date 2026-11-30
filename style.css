@@ -335,6 +335,34 @@ a:hover { color: var(--gold); }
 .deity-text p { margin: 0; }
 .deity-text p + p { margin-top: 1rem; }
 
+/* ---------- FAQ ---------- */
+
+.faq {
+  border-top: 1px solid var(--parchment);
+  margin-bottom: clamp(3rem, 7vw, 5rem);
+}
+
+.faq-item { border-bottom: 1px solid var(--line); }
+
+.faq-item summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1.4rem 0;
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--serif);
+  font-size: clamp(1.4rem, 2.4vw, 1.9rem);
+  line-height: 1.2;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: "+"; color: var(--dim); font-family: var(--sans); }
+.faq-item[open] summary::after { content: "\2212"; }
+.faq-item summary:hover { color: var(--gold); }
+
+.faq-answer { padding: 0 0 1.75rem; max-width: 38rem; color: var(--dim); }
+.faq-answer p { margin: 0; }
+
 /* ---------- Request form ---------- */
 
 .request-form { display: grid; gap: 1.5rem; }
