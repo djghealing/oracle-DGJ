@@ -321,6 +321,18 @@ a:hover { color: var(--gold); }
   background: var(--night-2);
 }
 
+.deity-image {
+  grid-column: 1 / 5;
+  aspect-ratio: 4 / 5;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  background: var(--night-2);
+  color: var(--dim);
+  font-size: .95rem;
+  text-align: center;
+}
+
 .deity-text { grid-column: 6 / -1; max-width: 38rem; }
 
 .deity-text h2 {
@@ -438,7 +450,8 @@ a:hover { color: var(--gold); }
   .block > .body,
   .deity-text { grid-column: 1 / -1; }
 
-  .deity img { grid-column: 1 / -1; max-width: 22rem; margin-bottom: 1.75rem; }
+  .deity img,
+  .deity-image { grid-column: 1 / -1; max-width: 22rem; margin-bottom: 1.75rem; }
 
   .invite .text-link { display: inline-block; margin: 1.25rem 0 0; }
 }
