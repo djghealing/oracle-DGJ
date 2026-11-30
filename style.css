@@ -94,7 +94,7 @@ a:hover { color: var(--gold); }
   width: .42em;
   height: .62em;
   margin-right: .45em;
-  border: 1.5px solid var(--gold);
+  background: var(--gold);
   border-radius: 50% 50% 45% 45% / 60% 60% 40% 40%;
   vertical-align: -.02em;
 }
