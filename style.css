@@ -481,3 +481,22 @@ a:hover { color: var(--gold); }
   margin: 0 auto;
   padding-bottom: clamp(4rem, 9vw, 7rem);
 }
+
+/* "Let The Oracle Select For You": the sa amulet in place of an image */
+.deity-sa { color: var(--gold); }
+.deity-sa .sa-mark { width: 62%; height: auto; }
+
+/* Question above the list of divinities */
+.petition-question {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(1.9rem, 3.4vw, 2.75rem);
+  line-height: 1.1;
+  letter-spacing: -.015em;
+  text-wrap: balance;
+  margin: 0;
+  padding-top: clamp(3rem, 7vw, 5.5rem);
+  padding-bottom: clamp(1rem, 3vw, 2rem);
+  border-top: 1px solid var(--line);
+}
+.petition-question + .deity { border-top: 0; }
